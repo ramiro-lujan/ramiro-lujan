@@ -64,7 +64,7 @@
 <p align="center">
   <a href="LINK_A_TU_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:TU_MAIL"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email" /></a>
+  <a href="mailto:ralujan2712@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email" /></a>
   &nbsp;
   <a href="https://github.com/ramiro-lujan"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" /></a>
 </p>
