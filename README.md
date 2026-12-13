@@ -1,15 +1,5 @@
 <h1 align="center">¡Hola! Soy Ramiro 👋</h1>
  
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas+%C2%B7+UTN+FRC;Desarrollador+Full-Stack;Backend+%C2%B7+Microservicios+%C2%B7+Arquitectura;Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+Node.js" alt="Typing SVG" />
-</p>
- 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ramiro-lujan&label=Visitas+al+perfil&color=1f6feb&style=flat" alt="Visitas al perfil" />
-</p>
- 
----
- 
 <img align="right" width="400" src="assets/dev.svg" alt="Desarrollador programando" />
  
 ### 🧑‍💻 Sobre mí
